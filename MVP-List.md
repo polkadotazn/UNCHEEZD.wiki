@@ -8,7 +8,7 @@ UNCHEEZD is a clone of UNTAPPD, which is an app that allows users to check in at
 6. User Profile (1 day) - User has a page displaying recent cheese-eating activities and user stats.
 7. A Production README (0.5 days)
 
-Bonus: Search
-Bonus: Badges
-Bonus: Venues
-Bonus: Friendships
+Bonus: Search<br>
+Bonus: Badges<br>
+Bonus: Venues<br>
+Bonus: Friendships<br>
