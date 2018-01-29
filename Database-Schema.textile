@@ -1,0 +1,26 @@
+<h1>Database Schema</h1>
+
+
+***
+
+<h3>Users</h3>
+
+|<b>Column Name </b> | <b>Data Type</b>   | <b>Details</b>   |
+|id | integer | not null, primary key|
+|username | string| not null, unique |
+|email | string| not null, unique|
+|img_url | string | |
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
+<br>
+<h3>Cheeses</h3>
+
+|<b>Column Name </b> | <b>Data Type</b>   | <b>Details</b>   |
+|id|integer|not null, primary key|
+|name|string|not null|
+|type|string| |
+|origin|string| not null|
+|created_at | datetime | not null |
+|updated_at | datetime | not null |
+
+
