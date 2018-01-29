@@ -1,3 +1,4 @@
+```
 {
     entities: {
      cheeses: {
@@ -28,7 +29,7 @@
            email_address: 'chzer@gmail.com',
            image_url: 'cheesegirl.jpeg'
          }
-       Cheese reviews: {
+       cheeseReviews: {
          1: {
            id: 1,
            cheese_id: 1,
@@ -36,7 +37,7 @@
            rating: 3,
            description: 'Not enough flavor'
          }
-         1: {
+         2: {
            id: 1,
            cheese_id: 2,
            user_id: 2,
@@ -55,5 +56,6 @@
          id: 7,
          username: 'moon_cheese',
       }
-    }
-  }
+   }
+}
+```
