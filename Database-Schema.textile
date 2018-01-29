@@ -1,8 +1,5 @@
 <h1>Database Schema</h1>
 
-
-***
-
 <h3>Users</h3>
 
 |<b>Column Name </b> | <b>Data Type</b>   | <b>Details</b>   |
@@ -24,7 +21,7 @@
 |origin|string| not null|
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
-
+<br>
 <h3>Cheeses</h3>
 
 |<b>Column Name </b> | <b>Data Type</b>   | <b>Details</b>   |
@@ -34,7 +31,7 @@
 |origin|string| not null|
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
-
+<br>
 <h3>Cheese Flavor Notes</h3>
 
 |<b>Column Name </b> | <b>Data Type</b>   | <b>Details</b>   |
@@ -45,4 +42,5 @@
 |votes|integer|not null|
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
+
 * index on [:user_id, :cheese_id], unique:true]
