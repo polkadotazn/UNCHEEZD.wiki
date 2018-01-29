@@ -1,6 +1,6 @@
 {
     entities: {
-       cheeses: {
+     cheeses: {
          1: {
            id: 1,
            name: 'Gorgonzola',
