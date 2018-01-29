@@ -1,5 +1,3 @@
-<h1>Database Schema</h1>
-
 <h3>Users</h3>
 
 |<b>Column Name </b> | <b>Data Type</b>   | <b>Details</b>   |
