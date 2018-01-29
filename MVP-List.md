@@ -1,4 +1,4 @@
-UNCHEEZD is a clone of UNTAPPD, which is an app that allows users to check in at the bar and then rate the beer that they drink. Similarly, UNCHEEZD will allow users to rate and write reviews of the cheeses they buy. 
+**UNCHEEZD** is a clone of UNTAPPD, which is an app that allows users to check in at the bar and then rate the beer that they drink. Similarly, UNCHEEZD will allow users to rate and write reviews of the cheeses they buy. 
 
 ### 1. Hosting on Heroku (0.5 days)
 ### 2. New account creation, login, guest/demo login (2 days)
