@@ -13,20 +13,20 @@
 <h3>Cheeses</h3>
 
 |<b>Column Name </b> | <b>Data Type</b>   | <b>Details</b>   |
-|id|integer|not null, primary key|
-|name|string|not null, indexed|
+|id|integer|not null, unique, primary key|
+|name|string|not null, unique, indexed|
+|description|text|not null|
 |type|string| |
 |brand|string| not null|
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 <br>
-<h3>Cheeses</h3>
+<h3>Cheese Reviews</h3>
 
 |<b>Column Name </b> | <b>Data Type</b>   | <b>Details</b>   |
 |id|integer|not null, primary key|
-|name|string|not null, indexed|
-|type|string| |
-|origin|string| not null|
+|rating|integer|not null, indexed|
+|review|text| |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 <br>
@@ -41,4 +41,4 @@
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 
-* index on [:user_id, :cheese_id], unique:true]
+* index on [:user_id, :cheese_id], unique:true
