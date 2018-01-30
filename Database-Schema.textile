@@ -21,16 +21,19 @@
 |origin|string| |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
+* index on [:name, :brand], unique:true
 <br>
 <h3>Cheese Reviews</h3>
 
 |<b>Column Name </b> | <b>Data Type</b>   | <b>Details</b>   |
 |id|integer|not null, primary key|
 |cheese_id|integer|not null, indexed, foreign key|
+|user_id|integer|not null, indexed, foreign key|
 |rating|integer|not null|
 |review|text| |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
+* index on [:user_id, :cheese_id], unique:true
 <br>
 <h3>Cheese Flavor Notes</h3>
 
