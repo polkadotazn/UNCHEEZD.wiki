@@ -34,7 +34,7 @@
 |review|text| |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
-* cheese_id references cheeses,
+* cheese_id references cheeses
 * user_id references users
 * index on [:user_id, :cheese_id], unique:true
 
