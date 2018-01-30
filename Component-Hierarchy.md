@@ -11,25 +11,30 @@
 * State: errors.login
 
 ## Global Feed
-* ProfileIndexContainer
-  * CheeseReviewIndexScramble
-    * CheeseReviewIndexItem
+* ProfileIndexContainer 
+  * CheeseReviewIndex
+    * Component: CheeseReviewIndexItem
+* Route: /#/home
 
 ## Cheese List
 * CheeseContainer
   * CheeseIndex
-    * CheeseIndexItem
+    * Component: CheeseIndexItem
+* Route: /#/cheeseboard
 
 ## Cheese Show
 * CheeseShowContainer
   * CheeseShow
    * CheeseReviewsIndex
+* Route: /#/cheeses/:cheeseId 
 
 ## Add A Cheese
 * CheeseFormContainer
   * CheeseForm
+* Route: /#/cheeses/:cheeseId/new
 
 ## Profile
 * UserShowContainer
-  * UserDetails
+  * Component: UserDetails
+* Route: /#/user/:userId
 
