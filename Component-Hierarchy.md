@@ -1,8 +1,9 @@
-## Main page
-* App
-  * NavBar
-  * MainPage
-  * Footer
+## Main Page
+* Root
+  * App
+    * NavBar
+    * MainPage
+    * Footer
 
 ## Session Form
 * SessionFormContainer
@@ -43,4 +44,3 @@
     * State: user[:id]
 * Route: /#/user/:userId
 * State: entities
-
