@@ -9,7 +9,7 @@
 |img_url | string | |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
-<br>
+
 <h3>Cheeses</h3>
 
 |<b>Column Name </b> | <b>Data Type</b>   | <b>Details</b>   |
@@ -22,7 +22,8 @@
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 * index on [:name, :brand], unique:true
-<br>
+
+
 <h3>Cheese Reviews</h3>
 
 |<b>Column Name </b> | <b>Data Type</b>   | <b>Details</b>   |
@@ -33,17 +34,25 @@
 |review|text| |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
+* cheese_id references cheeses,
+* user_id references users
 * index on [:user_id, :cheese_id], unique:true
-<br>
-<h3>Cheese Flavor Notes</h3>
+
+
+<h3>Flavor Tags</h3>
 
 |<b>Column Name </b> | <b>Data Type</b>   | <b>Details</b>   |
 |id|integer|not null, primary key|
+|flavor|string|not null|
+
+
+
+<h3>Flavor Tags (Joins Table)</h3>
+|<b>Column Name </b> | <b>Data Type</b>   | <b>Details</b>   |
 |user_id|integer|not null, indexed, foreign key|
 |cheese_id|integer|not null, indexed, foreign key|
-|flavor|string|not null|
-|votes|integer|not null|
-|created_at | datetime | not null |
-|updated_at | datetime | not null |
-
-* index on [:user_id, :cheese_id], unique:true
+|flavor_id|integer|not null, indexed, foreign key|
+* user_id references users
+* cheese_id references cheeses
+* flavor_id references flavors
+* index on [:user_id, :cheese_id, :flavor_id], unique:true
