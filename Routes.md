@@ -1,7 +1,8 @@
 # Frontend Routes
 * /login
 * /signup
-* /cheeseboard - cheese feed, homepage
+* /home - global review feed, homepage
+* /cheeseboard - cheese list
 * /users/:userId - user profile
 * /cheese/new - create a cheese
 * /cheese/:cheeseId - cheese's show page
