@@ -7,6 +7,8 @@
 ## Session Form
 * SessionFormContainer
   * SessionForm
+* Routes: /#/login and /#/signup
+* State: errors.login
 
 ## Global Feed
 * ProfileIndexContainer
