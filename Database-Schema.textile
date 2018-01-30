@@ -18,7 +18,7 @@
 |description|text|not null|
 |type|string|check_type in (a,b,...,z)|
 |brand|string| |
-|location|string| |
+|origin|string| |
 |created_at | datetime | not null |
 |updated_at | datetime | not null |
 <br>
