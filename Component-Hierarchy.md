@@ -36,5 +36,6 @@
 ## Profile
 * UserShowContainer
   * Component: UserDetails
+    * State: user[:id]
 * Route: /#/user/:userId
 
